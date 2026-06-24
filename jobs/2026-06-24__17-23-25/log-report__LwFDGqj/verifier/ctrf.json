@@ -1,0 +1,59 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 4,
+            "passed": 3,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1782302008.9598112,
+            "stop": 1782302008.9784782
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_report_exists",
+                "status": "passed",
+                "duration": 0.0004794579998588233,
+                "start": 1782302008.9711666,
+                "stop": 1782302008.9718204,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_total_requests",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0004609580000760616,
+                "start": 1782302008.9719496,
+                "stop": 1782302008.9770787,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_total_requests():\n        \"\"\"Criterion 2: total_requests is a positive integer.\"\"\"\n        data = json.loads(REPORT.read_text())\n        assert \"total_requests\" in data\n>       assert isinstance(data[\"total_requests\"], int)\nE       AssertionError: assert False\nE        +  where False = isinstance('wrong', int)\n\n/tests/test_outputs.py:16: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_unique_ips",
+                "status": "passed",
+                "duration": 0.00044604100003198255,
+                "start": 1782302008.9771862,
+                "stop": 1782302008.977754,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_top_path",
+                "status": "passed",
+                "duration": 0.00034370799994576373,
+                "start": 1782302008.9778812,
+                "stop": 1782302008.9783285,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}
